@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Scientific Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="calculator">
+    <input type="text" id="display" disabled>
+
+    <!-- Degree / Radian Toggle -->
+    <div class="mode">
+        <button onclick="setMode('DEG')">DEG</button>
+        <button onclick="setMode('RAD')">RAD</button>
+    </div>
+
+    <div class="buttons">
+        <button onclick="clearDisplay()">C</button>
+        <button onclick="deleteChar()">DEL</button>
+        <button onclick="append('%')">%</button>
+        <button onclick="append('/')">÷</button>
+
+        <button onclick="append('7')">7</button>
+        <button onclick="append('8')">8</button>
+        <button onclick="append('9')">9</button>
+        <button onclick="append('*')">×</button>
+
+        <button onclick="append('4')">4</button>
+        <button onclick="append('5')">5</button>
+        <button onclick="append('6')">6</button>
+        <button onclick="append('-')">−</button>
+
+        <button onclick="append('1')">1</button>
+        <button onclick="append('2')">2</button>
+        <button onclick="append('3')">3</button>
+        <button onclick="append('+')">+</button>
+
+        <button onclick="append('0')">0</button>
+        <button onclick="append('.')">.</button>
+        <button onclick="calculate()">=</button>
+        <button onclick="append(Math.PI)">π</button>
+
+        <!-- Trigonometric -->
+        <button onclick="scientific('sin')">sin</button>
+        <button onclick="scientific('cos')">cos</button>
+        <button onclick="scientific('tan')">tan</button>
+        <button onclick="scientific('sqrt')">√</button>
+
+        <!-- Hyperbolic -->
+        <button onclick="scientific('sinh')">sinh</button>
+        <button onclick="scientific('cosh')">cosh</button>
+        <button onclick="scientific('tanh')">tanh</button>
+        <button onclick="scientific('log')">log</button>
+
+        <!-- Extra Scientific -->
+        <button onclick="scientific('ln')">ln</button>
+        <button onclick="scientific('pow2')">x²</button>
+        <button onclick="scientific('pow2x')">2ˣ</button>
+        <button onclick="scientific('fact')">x!</button>
+
+        <button onclick="append(Math.E)">e</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
